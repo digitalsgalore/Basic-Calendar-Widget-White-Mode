@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calendar Widget</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="calendar-card">
+      <div class="calendar-header">
+        <button aria-label="Previous month" id="prev-btn" class="nav-btn">◀</button>
+        <div id="month-year" class="month-year">January 2026</div>
+        <button aria-label="Next month" id="next-btn" class="nav-btn">▶</button>
+      </div>
+
+      <div class="weekdays">
+        <div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div>
+      </div>
+
+      <div id="days" class="days-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
